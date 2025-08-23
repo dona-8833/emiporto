@@ -90,13 +90,14 @@ const Nav = () => {
                   {item.label}
                 </button>
               ))}
-              <a 
-                href="#" 
-                className="hero-button w-full mt-4 focus:outline-none focus:ring-2 focus:ring-ring"
-                aria-label="Download Resume"
-              >
-                Resume
-              </a>
+              <a
+  href="/resume.pdf"
+  download="Akintola-Abdulsamad-Resume.pdf"
+  className="hero-button w-fit mt-4 mx-auto block px-6 py-2 text-white bg-black rounded-lg shadow focus:outline-none focus:ring-2 focus:ring-ring"
+  aria-label="Download Resume"
+>
+  Download Resume
+</a>
             </div>
           </div>
         )}
