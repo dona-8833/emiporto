@@ -43,8 +43,8 @@ const Projects = () => {
       id: 5,
       title: "Portfolio Website",
       description: "A responsive portfolio showcasing projects and skills with smooth animations and modern design principles.",
-      technologies: ["React", "Tailwind CSS", "Framer Motion", "Vercel"],
-      liveUrl: "#",
+      technologies: ["React", "Tailwind CSS", "Vercel"],
+      liveUrl: "https://donadev.vercel.app/",
       githubUrl: "https://github.com/dona-8833",
       featured: false
     }
