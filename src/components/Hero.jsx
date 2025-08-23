@@ -34,13 +34,15 @@ const Hero = () => {
             >
               View My Work
             </a>
-            <a 
-              href="#" 
-              className="px-6 py-3 rounded-md border border-border bg-background/10 backdrop-blur-sm text-foreground hover:bg-background/20 transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-ring"
-              aria-label="Download CV"
-            >
-              Download CV
-            </a>
+<a 
+  href="/resume.pdf" 
+  download 
+  className="px-6 py-3 rounded-md border border-border bg-background/10 backdrop-blur-sm text-foreground hover:bg-background/20 transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-ring"
+  aria-label="Download CV"
+>
+  Download CV
+</a>
+
           </div>
           
           <div className="flex justify-center gap-6 mb-16 animate-fade-in animation-delay-600">

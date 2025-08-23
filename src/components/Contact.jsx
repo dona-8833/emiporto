@@ -64,7 +64,7 @@ const Contact = () => {
                 <input
                   type="hidden"
                   name="_next"
-                  value="https://yourwebsite.com/thank-you"
+                  value="https://donadev.vercel.app/"
                 />
                 <input type="hidden" name="_captcha" value="false" />
 

@@ -55,13 +55,15 @@ const Nav = () => {
                 <span className="absolute bottom-0 left-0 w-full h-0.5 bg-primary transform scale-x-0 origin-bottom-right transition-transform duration-300 hover:scale-x-100 hover:origin-bottom-left focus:scale-x-100 focus:origin-bottom-left"></span>
               </button>
             ))}
-            <a 
-              href="#" 
-              className="hero-button focus:outline-none focus:ring-2 focus:ring-ring"
-              aria-label="Download Resume"
-            >
-              Resume
-            </a>
+<a 
+  href="/resume.pdf" 
+  download 
+  className="hero-button focus:outline-none focus:ring-2 focus:ring-ring"
+  aria-label="Download Resume"
+>
+  Resume
+</a>
+
           </div>
 
           {/* Mobile Menu Button */}
