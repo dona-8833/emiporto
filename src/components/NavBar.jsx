@@ -56,7 +56,7 @@ const Nav = () => {
               </button>
             ))}
 <a 
-  href="/resume.pdf" 
+  href="/abdulsamadPortfolio.pdf" 
   download 
   className="hero-button focus:outline-none focus:ring-2 focus:ring-ring"
   aria-label="Download Resume"
