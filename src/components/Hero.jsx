@@ -47,21 +47,21 @@ const Hero = () => {
           
           <div className="flex justify-center gap-6 mb-16 animate-fade-in animation-delay-600">
             <a 
-              href="https://github.com" 
+              href="https://github.com/dona-8833" 
               className="text-muted-foreground hover:text-primary hover:scale-110 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-ring"
               aria-label="GitHub Profile"
             >
               <Github size={24} />
             </a>
             <a 
-              href="https://linkedin.com" 
+              href="https://www.linkedin.com/in/akintola-abdulsamad-128205344/" 
               className="text-muted-foreground hover:text-primary hover:scale-110 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-ring"
               aria-label="LinkedIn Profile"
             >
               <Linkedin size={24} />
             </a>
             <a 
-              href="mailto:your.email@example.com" 
+              href="mailto:akintolaabdulsamad2@gmail.com" 
               className="text-muted-foreground hover:text-primary hover:scale-110 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-ring"
               aria-label="Email Me"
             >

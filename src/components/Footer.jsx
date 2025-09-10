@@ -14,7 +14,7 @@ const Footer = () => {
     },
     {
       icon: Linkedin,
-      href: "https://linkedin.com",
+      href: "https://www.linkedin.com/in/akintola-abdulsamad-128205344/",
       label: "LinkedIn"
     },
     {
