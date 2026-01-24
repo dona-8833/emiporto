@@ -17,7 +17,7 @@ const projects = [
     title: "E-Commerce Platform",
     description: "A modern, responsive e-commerce platform with user authentication, shopping cart and payment integration",
     technologies: ["React", "JavaScript", "Tailwind CSS", "PayPal", "Supabase"],
-    liveUrl: "https://www.houseoftribe.store/",
+    liveUrl: "https://house-of-tribe.vercel.app",
     githubUrl: "https://github.com/dona-8833/house-of-tribe.git",
     featured: true
   },
