@@ -2,53 +2,63 @@ import React from 'react';
 import { ExternalLink, Github } from 'lucide-react';
 
 const Projects = () => {
-  const projects = [
-    {
-      id: 1,
-      title: "E-Commerce Platform",
-      description: "A modern, responsive e-commerce platform with user authentication, shopping cart and payment integration",
-      technologies: ["React", "JavaScript", "Tailwind CSS", "PayPal", "Supabase"],
-      liveUrl: "https://www.houseoftribe.store/",
-      githubUrl: "https://github.com/dona-8833/house-of-tribe.git",
-      featured: true
-    },
-    {
-      id: 2,
-      title: "Voting Platform",
-      description: "A secure web app where users can vote for candidates easily. Admins can add candidates and see vote counts in real time",
-      technologies: ["React", "Javascript", "Firebase","Tailwind CSS"],
-      liveUrl: "https://trendymates2025.vercel.app/",
-      githubUrl: "https://github.com/dona-8833/Trendyvote.git",
-      featured: true
-    },
-    {
-      id: 3,
-      title: "Landing Page",
-      description: " Designed and deployed responsive landing pages with fully functional contact forms, boosting lead generation and client engagement by up to 40%",
-      technologies: ["React", "Javascript", "Firebase","Tailwind CSS"],
-      liveUrl: "https://zevantaofficial.com/",
-      githubUrl: "https://github.com/dona-8833",
-      featured: true
-    },
-    {
-      id: 4,
-      title: "Weather App",
-      description: "A clean, intuitive dashboard providing detailed weather information with stunning visualizations and accurate forecasts.",
-      technologies: ["Javascript", "HTML", "Weather API", "CSS3"],
-      liveUrl: "https://dona-8833.github.io/weatherapp/",
-      githubUrl: "https://github.com/dona-8833/weatherapp.git",
-      featured: false
-    },
-    {
-      id: 5,
-      title: "Portfolio Website",
-      description: "A responsive portfolio showcasing projects and skills with smooth animations and modern design principles.",
-      technologies: ["React", "Tailwind CSS", "Vercel"],
-      liveUrl: "https://donadev.vercel.app/",
-      githubUrl: "https://github.com/dona-8833",
-      featured: false
-    }
-  ];
+const projects = [
+  {
+    id: 1,
+    title: "Mintellect NFT Minting UI",
+    description: "A modern and visually appealing NFT minting interface designed for seamless Web3 user experience.",
+    technologies: ["React", "JavaScript", "Tailwind CSS"],
+    liveUrl: "https://mintellect102.vercel.app/",
+    githubUrl: "https://github.com/dona-8833/nft.git",
+    featured: true
+  },
+  {
+    id: 2,
+    title: "E-Commerce Platform",
+    description: "A modern, responsive e-commerce platform with user authentication, shopping cart and payment integration",
+    technologies: ["React", "JavaScript", "Tailwind CSS", "PayPal", "Supabase"],
+    liveUrl: "https://www.houseoftribe.store/",
+    githubUrl: "https://github.com/dona-8833/house-of-tribe.git",
+    featured: true
+  },
+  {
+    id: 3,
+    title: "Voting Platform",
+    description: "A secure web app where users can vote for candidates easily. Admins can add candidates and see vote counts in real time",
+    technologies: ["React", "JavaScript", "Firebase", "Tailwind CSS"],
+    liveUrl: "https://trendymates2025.vercel.app/",
+    githubUrl: "https://github.com/dona-8833/Trendyvote.git",
+    featured: true
+  },
+  {
+    id: 4,
+    title: "Landing Page",
+    description: "Designed and deployed responsive landing pages with fully functional contact forms, boosting lead generation and client engagement by up to 40%",
+    technologies: ["React", "JavaScript", "Firebase", "Tailwind CSS"],
+    liveUrl: "https://zevantaofficial.com/",
+    githubUrl: "https://github.com/dona-8833",
+    featured: true
+  },
+  {
+    id: 5,
+    title: "Weather App",
+    description: "A clean, intuitive dashboard providing detailed weather information with stunning visualizations and accurate forecasts.",
+    technologies: ["JavaScript", "HTML", "Weather API", "CSS3"],
+    liveUrl: "https://dona-8833.github.io/weatherapp/",
+    githubUrl: "https://github.com/dona-8833/weatherapp.git",
+    featured: false
+  },
+  {
+    id: 6,
+    title: "Portfolio Website",
+    description: "A responsive portfolio showcasing projects and skills with smooth animations and modern design principles.",
+    technologies: ["React", "Tailwind CSS", "Vercel"],
+    liveUrl: "https://donadev.vercel.app/",
+    githubUrl: "https://github.com/dona-8833",
+    featured: false
+  }
+];
+
 
   const featuredProjects = projects.filter(project => project.featured);
   const otherProjects = projects.filter(project => !project.featured);
