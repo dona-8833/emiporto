@@ -8,14 +8,14 @@ const Contact = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "temitopeabdulsamad2@gmail.com",
-      href: "mailto:temitopeabdulsamad2@gmail.com",
+      value: "eminence742@gmail.com",
+      href: "mailto:eminence742@gmail.com",
     },
     {
       icon: Phone,
       label: "Phone",
-      value: "+2348104879853",
-      href: "tel:+2348104879853",
+      value: "+2347032195872",
+      href: "tel:+2347032195872",
     },
     {
       icon: MapPin,
@@ -28,17 +28,17 @@ const Contact = () => {
   const socialLinks = [
     {
       icon: Github,
-      href: "https://github.com/dona-8833",
+      href: "https://github.com/D-Eminence",
       label: "GitHub",
     },
     {
       icon: Linkedin,
-      href: "https://www.linkedin.com/in/akintola-abdulsamad-128205344/",
+      href: "https://linkedin.com/in/ibrahim-umar-eminence",
       label: "LinkedIn",
     },
     {
       icon: Twitter,
-      href: "https://x.com/Asap_og3?t=U2SMMxfv1IJ-cYTEJH5HnQ&s=08",
+      href: "https://x.com/D_Eminence1",
       label: "X",
     },
   ];

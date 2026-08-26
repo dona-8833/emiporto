@@ -40,7 +40,7 @@ const Nav = () => {
             className="gradient-text text-xl font-bold hover:scale-105 transition-transform duration-300 focus:outline-none focus:ring-2 focus:ring-ring"
             aria-label="Home"
           >
-            DONA
+            D Eminence
           </a>
 
           {/* Desktop Navigation */}

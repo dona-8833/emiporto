@@ -5,19 +5,19 @@ const Skills = () => {
     {
       title: "Frontend",
       description: "Crafting responsive, user-friendly interfaces with modern frameworks and styling.",
-      skills: ["React", "JavaScript", "HTML5", "CSS3", "Tailwind CSS"],
+      skills: ["React", "JavaScript", "HTML5", "CSS3", "Tailwind CSS","Nextjs"],
       highlightedSkills: ["React", "JavaScript"]
     },
     {
       title: "Backend",
       description: "Building robust server-side solutions with scalable databases and APIs.",
-      skills: ["Node.js", "Express", "PostgreSQL", "MongoDB", "Supabase", "Firebase"],
-      highlightedSkills: ["Node.js", "Express"]
+      skills: [ "PostgreSQL", "Supabase","Go","Python","Auth","REST API"],
+      highlightedSkills: ["Go", "Python"]
     },
     {
       title: "Tools & Others",
       description: "Leveraging tools for efficient development, testing, and deployment workflows.",
-      skills: ["Git", "Figma", "Vite", "Jest", "Vercel", "Netlify", "VSCode"],
+      skills: ["Git", "Figma", "Vite", "Vercel", "AWS", "VSCode","Cloudflare","Github"],
       highlightedSkills: ["Git", "Figma"]
     }
   ];

@@ -9,17 +9,17 @@ const Footer = () => {
   const socialLinks = [
     {
       icon: Github,
-      href: "https://github.com/dona-8833",
+      href: "https://github.com/D-Eminence",
       label: "GitHub"
     },
     {
       icon: Linkedin,
-      href: "https://www.linkedin.com/in/akintola-abdulsamad-128205344/",
+      href: "https://linkedin.com/in/ibrahim-umar-eminence",
       label: "LinkedIn"
     },
     {
       icon: Twitter,
-      href: "https://x.com/Asap_og3?t=U2SMMxfv1IJ-cYTEJH5HnQ&s=08",
+      href: "https://x.com/D_Eminence1",
       label: "Twitter"
     }
   ];
@@ -55,7 +55,7 @@ const Footer = () => {
 
             
             <p className="text-xs md:text-sm text-muted-foreground">
-              © {new Date().getFullYear()} Akintola Abdulsamad. All rights reserved.
+              © {new Date().getFullYear()} Ibrahim Umar. All rights reserved.
             </p>
             
             <div className="flex flex-wrap justify-center gap-6 md:gap-8 text-sm md:text-base">
