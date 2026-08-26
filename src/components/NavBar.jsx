@@ -56,7 +56,7 @@ const Nav = () => {
               </button>
             ))}
 <a 
-  href="/abdulsamadPortfolio.pdf" 
+  href="/umar.pdf" 
   download 
   className="hero-button focus:outline-none focus:ring-2 focus:ring-ring"
   aria-label="Download Resume"
@@ -91,8 +91,8 @@ const Nav = () => {
                 </button>
               ))}
               <a
-  href="/resume.pdf"
-  download="Akintola-Abdulsamad-Resume.pdf"
+  href="/umar.pdf"
+  download="umar.pdf"
   className="hero-button w-fit mt-4 mx-auto block px-6 py-2 text-white bg-black rounded-lg shadow focus:outline-none focus:ring-2 focus:ring-ring"
   aria-label="Download Resume"
 >
